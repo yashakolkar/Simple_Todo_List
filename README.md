@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# Simple_Todo_List
+"Simple_Todo_List" is a frontend-based Todo_List application developed using Next.js. It allows users to add, view, update, and delete tasks on the client side. Each task uses a unique slug for dynamic routing, enabling clean URLs and smooth navigation without backend or database integration.
+>>>>>>> 44a33462a91d6f8cb40765b0160ae8a89666b5f5
